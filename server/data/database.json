@@ -543,6 +543,56 @@
   ],
   "auditLogs": [
     {
+      "id": "log-1793686325659-cvq1",
+      "timestamp": "2026-11-03T06:12:05.659Z",
+      "userId": "u-admin",
+      "userName": "Bosh Administrator",
+      "userRole": "admin",
+      "action": "KIRISH",
+      "targetEntity": "User",
+      "details": "Foydalanuvchi tizimga kirdi: @admin"
+    },
+    {
+      "id": "log-1793686284574-yo39",
+      "timestamp": "2026-11-03T06:11:24.574Z",
+      "userId": "u-manager",
+      "userName": "Katta Menejer",
+      "userRole": "manager",
+      "action": "KIRISH",
+      "targetEntity": "User",
+      "details": "Foydalanuvchi tizimga kirdi: @manager"
+    },
+    {
+      "id": "log-1793686235310-mlgu",
+      "timestamp": "2026-11-03T06:10:35.310Z",
+      "userId": "u-t-1",
+      "userName": "Berdiqulov Erali Asatullayevich",
+      "userRole": "teacher",
+      "action": "KIRISH",
+      "targetEntity": "User",
+      "details": "Foydalanuvchi tizimga kirdi: @erali"
+    },
+    {
+      "id": "log-1793685375212-gbwg",
+      "timestamp": "2026-11-03T05:56:15.212Z",
+      "userId": "u-t-1",
+      "userName": "Berdiqulov Erali Asatullayevich",
+      "userRole": "teacher",
+      "action": "KIRISH",
+      "targetEntity": "User",
+      "details": "Foydalanuvchi tizimga kirdi: @erali"
+    },
+    {
+      "id": "log-1793685328084-pvfi",
+      "timestamp": "2026-11-03T05:55:28.084Z",
+      "userId": "u-admin",
+      "userName": "Bosh Administrator",
+      "userRole": "admin",
+      "action": "KIRISH",
+      "targetEntity": "User",
+      "details": "Foydalanuvchi tizimga kirdi: @admin"
+    },
+    {
       "id": "log-1793627041546-lwvj",
       "timestamp": "2026-11-02T13:44:01.546Z",
       "userId": "u-t-1",
